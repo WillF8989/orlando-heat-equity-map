@@ -1,0 +1,19 @@
+{
+  "n_tracts": 264,
+  "lowest_income_quartile_temp_F": 4.75,
+  "highest_income_quartile_temp_F": -0.52,
+  "delta_temp_F": 5.27,
+  "delta_temp_p": 1.259330553269523e-16,
+  "delta_canopy_pct_points": -8.26,
+  "pearson_r": -0.764,
+  "pearson_p": 7.572121840724701e-52,
+  "spearman_rho": -0.764,
+  "spearman_p": 1.017333499561486e-51,
+  "ols_r2": 0.622,
+  "ols_canopy_coef": -0.3091,
+  "ols_canopy_p": 2.1390495462286144e-43,
+  "ols_income_coef_per_1k": -0.0246,
+  "ols_income_p": 5.349619282175323e-07,
+  "priority_tracts_top10pct_composite": 27,
+  "strict_hot_and_low_canopy_tracts": 10
+}
